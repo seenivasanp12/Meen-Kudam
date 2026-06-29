@@ -1,0 +1,45 @@
+import type { Restaurant } from '../types';
+
+export const restaurant: Restaurant = {
+  name: 'Meen Kudam',
+  tagline: "Nagercoil's Most Celebrated Seafood & South Indian Restaurant",
+  address: '12, Kottar Main Road, Near Nagaraja Temple, Nagercoil - 629001',
+  phone: '+91 94890 12345',
+  email: 'hello@meenkudam.in',
+  rating: 4.8,
+  reviewCount: 2847,
+  deliveryTime: '35–50 min',
+  minOrder: 150,
+  deliveryRadius: '8 km',
+  established: 1987,
+  openingHours: {
+    Monday:    '6:00 AM – 11:00 PM',
+    Tuesday:   '6:00 AM – 11:00 PM',
+    Wednesday: '6:00 AM – 11:00 PM',
+    Thursday:  '6:00 AM – 11:00 PM',
+    Friday:    '6:00 AM – 11:30 PM',
+    Saturday:  '6:00 AM – 11:30 PM',
+    Sunday:    '6:00 AM – 11:30 PM',
+  },
+  socialLinks: {
+    instagram: 'https://instagram.com/meenkudam',
+    facebook:  'https://facebook.com/meenkudam',
+    zomato:    'https://zomato.com/meenkudam',
+    swiggy:    'https://swiggy.com/meenkudam',
+  },
+  awards: [
+    'Best Seafood Restaurant — Kanyakumari District 2023',
+    'Times Food Award 2022',
+    'Zomato Trending Restaurant 2024',
+    'Tamil Nadu Tourism Culinary Heritage Award 2021',
+    'South India Food Festival — People\'s Choice 2020',
+  ],
+  specialties: [
+    'Nagercoil Fish Curry',
+    'Crab Masala',
+    'Prawn Biryani',
+    'Kothu Parotta',
+    'Vanjaram Fish Fry',
+    'Chettinad Chicken Curry',
+  ],
+};

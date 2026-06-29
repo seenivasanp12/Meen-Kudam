@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Google Fonts are loaded via index.html ─────────────────────────────── */
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #09090b;   /* zinc-950 */
+    color: #f4f4f5;              /* zinc-100 */
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  /* ── Custom thin amber scrollbar ─────────────────────────────────────── */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #d97706 #18181b;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #18181b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d97706;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #f59e0b;
+  }
+  /* Hide scrollbar on elements with .scrollbar-hide */
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+@layer components {
+  /* Legacy utility classes kept for any older components */
+  .btn-primary {
+    @apply bg-amber-500 text-zinc-900 font-semibold px-6 py-3 rounded-lg hover:bg-amber-400 transition-colors duration-200;
+  }
+
+  .btn-outline {
+    @apply border border-amber-500 text-amber-500 px-6 py-3 rounded-lg hover:bg-amber-500 hover:text-zinc-900 transition-colors duration-200;
+  }
+
+  .card-dark {
+    @apply bg-zinc-900 border border-zinc-800 rounded-2xl;
+  }
+
+  .section-title {
+    @apply font-display text-3xl md:text-4xl text-zinc-100 font-bold;
+  }
+}
+
+@layer utilities {
+  /* Page-level fade-in (triggered by key change on <main>) */
+  .page-enter {
+    animation: fadeIn 0.25s ease-out forwards;
+  }
+}
